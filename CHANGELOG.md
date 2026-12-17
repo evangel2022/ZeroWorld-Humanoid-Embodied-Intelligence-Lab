@@ -1,20 +1,21 @@
 # CHANGELOG — ZeroWorld
 
 All notable changes to ZeroWorld (Humanoid Embodied Intelligence Lab).
-This project is not published to any registry/remote; entries describe local release
-candidates only.
+This project is published publicly on GitHub:
+https://github.com/evangel2022/ZeroWorld-Humanoid-Embodied-Intelligence-Lab
+(entries describe release candidates; nothing is published to npm or other registries).
 
 ## 0.2.0-rc.4 — 2026-12-17 — DSH-ZW-FINAL-PUBLICATION-001 (final public release)
 
 First public release of ZeroWorld.
 
 ### Licence
-- **Project code and documentation adopted the Apache License 2.0** (owner decision, 2026-12-17; `Copyright 2026 Lei Meng`). `LICENSE` replaced with the full Apache-2.0 text; `package.json` `license` set to `Apache-2.0`; README (EN/ZH) badge and licence sections, `SECURITY.md`, `CONTRIBUTING.md` and `THIRD-PARTY-NOTICES.md` updated.
+- **Project code and documentation adopted the Apache License 2.0** (owner decision, 2026-12-17; `Copyright 2026 Lei Meng`). `LICENSE` is the official, unmodified Apache-2.0 text (GitHub license detection reports Apache-2.0); copyright and third-party attribution are in the new `NOTICE` file; `package.json` `license` set to `Apache-2.0`; README (EN/ZH) badge and licence sections, `SECURITY.md`, `CONTRIBUTING.md` and `THIRD-PARTY-NOTICES.md` updated.
 - Third-party components and assets keep their own licences and are **not** relicensed under Apache-2.0: Unitree H1 model BSD-3-Clause, MuJoCo Apache-2.0 (local only), JavaScript dependencies MIT / ISC / etc.
 
 ### Publication
-- Repository `evangel2022/ZeroWorld-Humanoid-Embodied-Intelligence-Lab` made public; first commit on `main`; GitHub **Pre-release** `v0.2.0-rc.4` — "ZeroWorld 0.2.0-rc.4 — Public Evaluation Candidate" with the validated 187-file candidate ZIP attached.
-- Public file scope: **174 files** (same membership as the rc.4 prep allowlist; `LICENSE` now Apache-2.0, READMEs/notices/metadata updated).
+- Repository `evangel2022/ZeroWorld-Humanoid-Embodied-Intelligence-Lab` made public; `main` branch pushed; GitHub **Pre-release** `v0.2.0-rc.4` — "ZeroWorld 0.2.0-rc.4 — Public Evaluation Candidate" with the validated 188-file candidate ZIP attached.
+- Public file scope: **175 files** — the rc.4 prep allowlist (174) + `NOTICE`; `LICENSE` is the canonical Apache-2.0 text, READMEs/notices/metadata updated.
 
 ### Unchanged
 - No changes to simulation algorithms, balance controllers, physics model, application logic or tests; version remains `0.2.0-rc.4`.
