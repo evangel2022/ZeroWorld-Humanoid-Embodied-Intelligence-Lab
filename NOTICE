@@ -1,0 +1,24 @@
+ZeroWorld — Zero-Real-World-Data Embodied Intelligence Lab
+Copyright 2026 Lei Meng
+
+ZeroWorld's own code and documentation are licensed under the Apache License, Version 2.0
+(see the LICENSE file). The Apache-2.0 text in LICENSE is the official, unmodified license text.
+
+This product includes third-party components and assets that are NOT relicensed under
+Apache-2.0 and remain under their own licenses:
+
+  - Unitree H1 robot description / meshes (MuJoCo Menagerie, unitree_h1):
+    BSD-3-Clause — Copyright (c) 2016-2023 HangZhou YuShu TECHNOLOGY CO.,LTD.
+    ("Unitree Robotics"). Full text: public/models/h1/LICENSE.
+  - MuJoCo 3.3.7 physics engine: Apache-2.0 (used locally via the optional project-local
+    Python environment; not bundled in this repository or the release package).
+  - JavaScript dependencies (bundled in the static app build):
+    react, react-dom, react-router-dom, three — MIT; lucide-react — ISC.
+  - Development / test dependencies: MIT / Apache-2.0 / ISC / BSD and others; some
+    dev-only optional packages are LGPL-3.0-or-later / CC-BY-4.0 and are NOT distributed
+    in the production bundle or the release package.
+
+See THIRD-PARTY-NOTICES.md for the full third-party attribution and license summary.
+
+Author / maintainer: Lei Meng — evangel2022@163.com
+Repository: https://github.com/evangel2022/ZeroWorld-Humanoid-Embodied-Intelligence-Lab

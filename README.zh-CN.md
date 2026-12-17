@@ -365,7 +365,8 @@ node simulation/test_worker_crash.mjs      # worker 被杀 → WORKER_EXITED →
 - [SECURITY.md](SECURITY.md) —— 本地优先的安全姿态：仅 loopback 的 bridge、CORS 白名单、无凭据、无遥测；以及私下报告问题的方式。
 - [CHANGELOG.md](CHANGELOG.md) —— 发布候选历史（`0.2.0-rc.1` → `0.2.0-rc.4`）。
 - [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md) —— 第三方组件与许可证。Unitree H1 资产为 **BSD-3-Clause**（MuJoCo Menagerie `unitree_h1`），许可证随附于 [`public/models/h1/LICENSE`](public/models/h1/LICENSE)。
-- **许可证：** ZeroWorld 的自有代码与文档采用 **Apache License 2.0** — Copyright 2026 Lei Meng（完整 Apache-2.0 文本见 [`LICENSE`](LICENSE)）。第三方组件与资产**不**随 Apache-2.0 重新许可，保留各自许可证：Unitree H1 模型 **BSD-3-Clause**（[`public/models/h1/LICENSE`](public/models/h1/LICENSE)）、MuJoCo **Apache-2.0**（仅本地、不随包分发）、JavaScript 依赖 MIT / ISC 等（见 [`THIRD-PARTY-NOTICES.md`](THIRD-PARTY-NOTICES.md)）。
+- [NOTICE](NOTICE) —— Apache-2.0 发布的版权（`Copyright 2026 Lei Meng`）与第三方归属声明。
+- **许可证：** ZeroWorld 的自有代码与文档采用 **Apache License 2.0** — Copyright 2026 Lei Meng（完整 Apache-2.0 文本见 [`LICENSE`](LICENSE)；版权与第三方归属见 [`NOTICE`](NOTICE)）。第三方组件与资产**不**随 Apache-2.0 重新许可，保留各自许可证：Unitree H1 模型 **BSD-3-Clause**（[`public/models/h1/LICENSE`](public/models/h1/LICENSE)）、MuJoCo **Apache-2.0**（仅本地、不随包分发）、JavaScript 依赖 MIT / ISC 等（见 [`THIRD-PARTY-NOTICES.md`](THIRD-PARTY-NOTICES.md)）。
 
 ---
 

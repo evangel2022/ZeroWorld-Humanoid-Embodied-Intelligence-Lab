@@ -325,7 +325,8 @@ Planned, not promised — no dates:
 - [SECURITY.md](SECURITY.md) — local-first security posture: loopback-only bridge, CORS allowlist, no credentials, no telemetry; how to report a finding privately.
 - [CHANGELOG.md](CHANGELOG.md) — release-candidate history (`0.2.0-rc.1` → `0.2.0-rc.4`).
 - [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md) — third-party components and licenses. The Unitree H1 asset is **BSD-3-Clause** (MuJoCo Menagerie, `unitree_h1`); its license ships at [`public/models/h1/LICENSE`](public/models/h1/LICENSE).
-- **License:** ZeroWorld's own code and documentation are licensed under the **Apache License 2.0** — Copyright 2026 Lei Meng (see [`LICENSE`](LICENSE) for the full Apache-2.0 text). Third-party components and assets are **not** relicensed under Apache-2.0 and keep their own licenses: the Unitree H1 model is **BSD-3-Clause** ([`public/models/h1/LICENSE`](public/models/h1/LICENSE)), MuJoCo is **Apache-2.0** (local only, not bundled), and the JavaScript dependencies keep MIT / ISC / etc. (see [`THIRD-PARTY-NOTICES.md`](THIRD-PARTY-NOTICES.md)).
+- [NOTICE](NOTICE) — copyright (`Copyright 2026 Lei Meng`) and third-party attribution notice for the Apache-2.0 release.
+- **License:** ZeroWorld's own code and documentation are licensed under the **Apache License 2.0** — Copyright 2026 Lei Meng (see [`LICENSE`](LICENSE) for the full Apache-2.0 text and [`NOTICE`](NOTICE) for the copyright and third-party attribution notice). Third-party components and assets are **not** relicensed under Apache-2.0 and keep their own licenses: the Unitree H1 model is **BSD-3-Clause** ([`public/models/h1/LICENSE`](public/models/h1/LICENSE)), MuJoCo is **Apache-2.0** (local only, not bundled), and the JavaScript dependencies keep MIT / ISC / etc. (see [`THIRD-PARTY-NOTICES.md`](THIRD-PARTY-NOTICES.md)).
 
 ---
 
