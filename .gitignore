@@ -1,0 +1,55 @@
+# ---- dependencies / builds / test output (never public) ----
+node_modules/
+.venv-mujoco/
+dist/
+playwright-report/
+test-results/
+*.local
+.DS_Store
+Thumbs.db
+
+# ---------------------------------------------------------------------------
+# Internal-only material — NOT part of the public repository snapshot.
+# The publishable set is defined explicitly by the owner's allowlist
+# (PUBLIC-FILE-ALLOWLIST.md, kept in the local _audit/ directory).
+# Under docs/ only the README display images (docs/images/readme/*.png) are public.
+# ---------------------------------------------------------------------------
+_audit/
+release/
+baseline-copies/
+
+# docs: internal reports / guides / screenshots / demo / model sources stay local;
+# only the README display images are published.
+docs/*
+!docs/images/
+docs/images/*
+!docs/images/readme/
+docs/images/readme/*
+!docs/images/readme/*.png
+
+# internal tooling and milestone scripts (not needed to run the app or its tests)
+scripts/
+
+# internal simulation notes (contain build-machine paths), the model-build tool that reads
+# unpublished model sources, and generated outputs/logs
+simulation/README.md
+simulation/build_h1_model.py
+simulation/*.log
+simulation/*.json
+simulation/_tmp_*
+__pycache__/
+*.pyc
+
+# root scratch / benchmark leftovers
+bench-run.json
+stress-lifecycle-gpu.json
+unmount-midload.json
+probe-rough.log
+ZW-3D-PERFORMANCE-001-BENCHMARK.md
+
+# H1 3D asset: only the Meshopt GLB used by the app + attribution are published
+# (other rollback/experiment GLB variants stay in the source workspace)
+public/models/h1/*
+!public/models/h1/unitree-h1-meshopt.glb
+!public/models/h1/LICENSE
+!public/models/h1/README.md

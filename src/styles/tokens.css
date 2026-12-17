@@ -1,0 +1,131 @@
+/* ==========================================================================
+   ZeroWorld design tokens
+   A dark, restrained research-workstation palette: neutral graphite surfaces,
+   a single cool cobalt-iris accent, and muted instrumentation accents.
+   ========================================================================== */
+
+:root {
+  /* --- Surfaces (darkest → lightest) ------------------------------------ */
+  --zw-void: #08090c;
+  --zw-bg: #0b0d11;
+  --zw-surface-0: #0f1217;
+  --zw-surface-1: #14171e;
+  --zw-surface-2: #191d26;
+  --zw-surface-3: #1f2430;
+  --zw-surface-4: #262c3a;
+  --zw-overlay: rgba(8, 9, 12, 0.72);
+
+  /* --- Lines ------------------------------------------------------------- */
+  --zw-line: #232833;
+  --zw-line-soft: #1b1f28;
+  --zw-line-strong: #2f3646;
+  --zw-line-focus: #44506b;
+
+  /* --- Text -------------------------------------------------------------- */
+  --zw-text: #e9ecf3;
+  --zw-text-2: #b4bccd;
+  --zw-text-3: #8891a6;
+  --zw-text-4: #606a80;
+  --zw-text-inverse: #0b0d11;
+
+  /* --- Accent (cobalt-iris) --------------------------------------------- */
+  --zw-accent: #6b8afd;
+  --zw-accent-strong: #8aa3ff;
+  --zw-accent-deep: #4d68d6;
+  --zw-accent-soft: rgba(107, 138, 253, 0.13);
+  --zw-accent-softer: rgba(107, 138, 253, 0.07);
+  --zw-accent-line: rgba(107, 138, 253, 0.32);
+
+  /* --- Semantic ---------------------------------------------------------- */
+  --zw-ok: #4cc38a;
+  --zw-ok-soft: rgba(76, 195, 138, 0.12);
+  --zw-ok-line: rgba(76, 195, 138, 0.34);
+  --zw-warn: #e0a83c;
+  --zw-warn-soft: rgba(224, 168, 60, 0.12);
+  --zw-warn-line: rgba(224, 168, 60, 0.34);
+  --zw-danger: #e56a6a;
+  --zw-danger-soft: rgba(229, 106, 106, 0.12);
+  --zw-danger-line: rgba(229, 106, 106, 0.34);
+  --zw-info: #5aa7c9;
+  --zw-info-soft: rgba(90, 167, 201, 0.12);
+  --zw-info-line: rgba(90, 167, 201, 0.34);
+  --zw-violet: #a58cf0;
+  --zw-violet-soft: rgba(165, 140, 240, 0.12);
+  --zw-teal: #3fb7a4;
+  --zw-teal-soft: rgba(63, 183, 164, 0.12);
+
+  /* --- Typography -------------------------------------------------------- */
+  --zw-font-sans: 'Inter', 'Segoe UI Variable Text', 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif;
+  --zw-font-mono: 'JetBrains Mono', 'Cascadia Mono', 'Cascadia Code', Consolas, 'SFMono-Regular', Menlo, monospace;
+  --zw-font-display: 'Inter', 'Segoe UI Variable Display', 'Segoe UI', system-ui, -apple-system, sans-serif;
+
+  --zw-text-2xs: 10.5px;
+  --zw-text-xs: 11px;
+  --zw-text-sm: 12px;
+  --zw-text-base: 13px;
+  --zw-text-md: 14px;
+  --zw-text-lg: 16px;
+  --zw-text-xl: 19px;
+  --zw-text-2xl: 24px;
+  --zw-text-3xl: 30px;
+  --zw-text-4xl: 38px;
+
+  --zw-leading-tight: 1.25;
+  --zw-leading: 1.5;
+  --zw-tracking-wide: 0.07em;
+  --zw-tracking-wider: 0.12em;
+
+  /* --- Spacing (4px base) ------------------------------------------------ */
+  --zw-space-1: 4px;
+  --zw-space-2: 8px;
+  --zw-space-3: 12px;
+  --zw-space-4: 16px;
+  --zw-space-5: 20px;
+  --zw-space-6: 24px;
+  --zw-space-7: 32px;
+  --zw-space-8: 40px;
+  --zw-space-9: 48px;
+
+  /* --- Radii ------------------------------------------------------------- */
+  --zw-radius-xs: 4px;
+  --zw-radius-sm: 6px;
+  --zw-radius-md: 8px;
+  --zw-radius-lg: 10px;
+  --zw-radius-xl: 12px;
+  --zw-radius-pill: 999px;
+
+  /* --- Shadows ----------------------------------------------------------- */
+  --zw-shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.35);
+  --zw-shadow-md: 0 6px 18px rgba(0, 0, 0, 0.38);
+  --zw-shadow-lg: 0 18px 50px rgba(0, 0, 0, 0.55);
+  --zw-shadow-glow: 0 0 0 1px var(--zw-accent-line), 0 0 22px rgba(107, 138, 253, 0.16);
+
+  /* --- Layout ------------------------------------------------------------ */
+  --zw-sidebar-w: 232px;
+  --zw-sidebar-w-collapsed: 60px;
+  --zw-topbar-h: 56px;
+  --zw-content-max: 1560px;
+
+  /* --- Motion ------------------------------------------------------------ */
+  --zw-ease: cubic-bezier(0.22, 0.61, 0.36, 1);
+  --zw-ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --zw-dur-fast: 110ms;
+  --zw-dur: 170ms;
+  --zw-dur-slow: 260ms;
+
+  /* --- Z-index ----------------------------------------------------------- */
+  --zw-z-sidebar: 40;
+  --zw-z-topbar: 30;
+  --zw-z-popover: 60;
+  --zw-z-modal: 80;
+  --zw-z-toast: 90;
+
+  /* --- Chart palette ----------------------------------------------------- */
+  --zw-chart-1: #6b8afd;
+  --zw-chart-2: #3fb7a4;
+  --zw-chart-3: #e0a83c;
+  --zw-chart-4: #a58cf0;
+  --zw-chart-5: #e56a6a;
+  --zw-chart-grid: rgba(255, 255, 255, 0.055);
+  --zw-chart-axis: rgba(255, 255, 255, 0.1);
+}

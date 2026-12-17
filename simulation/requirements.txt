@@ -1,0 +1,4 @@
+# DSH-ZW-REAL-SIMULATION-001 · Python deps for the project-local MuJoCo venv (.venv-mujoco)
+# Python 3.12 (cp312-win_amd64 wheels). CPU-only; no CUDA.
+mujoco==3.3.7
+numpy>=2.0
